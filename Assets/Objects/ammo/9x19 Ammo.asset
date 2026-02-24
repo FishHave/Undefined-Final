@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0eec141c505146feb0504f1bed3a6776, type: 3}
+  m_Name: 9x19 Ammo
+  m_EditorClassIdentifier: 
+  name: "9mm\u4FC4\u7F57\u65AF\u9646\u519B\u901A\u7528\u5F39\u836F"
+  weigh: 1
+  description: "\u542B9x18\u30019x21mm\u53E3\u5F84\uFF0C\u80FD\u591F\u63D0\u4F9B\u7ED9\u591A\u6570\u4E3B\u6D41\u4FC4\u7F57\u65AF\u9646\u519B\u73B0\u5F79\u624B\u67AA\u4F7F\u7528\u3002"
+  icon: {fileID: 21300000, guid: 547b47d5ec513aa4b803b92a32fc2662, type: 3}
+  droppedItem: {fileID: 6372287665423453087, guid: fb4531e8ffc2384429a5ea7c60f5a2b0, type: 3}
+  category: 2
+  behaviour:
+    m_PersistentCalls:
+      m_Calls: []
